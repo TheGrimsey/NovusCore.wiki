@@ -1,11 +1,13 @@
 ## Preface
 NovusCore is not production ready at the time of writing and much can & will change before it is. There are no guarantees that current data will work in future versions of the software. We only supports **64-bit** systems.
 
+The main repository is the "stable" build of NovusCore and all the 
+
 This guide tries to go through everything for inexperienced users parts are skippable by experienced users.
 ***
 
 ## Part 1: Installation prerequisites.
- *Software required to build & run NovusCore.*
+*Software required to build & run NovusCore.*
 
 [CMake 3.12+](https://cmake.org/download/)
 
@@ -49,7 +51,11 @@ Using CMake you can set up your workspace.
 
 ***
 
-## Part 4: Building project.
+## Part 4: Building NovusCore.
+After opening the NovusCore project through CMake you will want to build the project for future steps. This step is highly dependent on 
+your IDE.
+
+In Visual Studio you can build everything by clicking `Build -> Build Solution` or `Ctrl + Shift + B`
 
 ## Part 5: Extracting data.
 
