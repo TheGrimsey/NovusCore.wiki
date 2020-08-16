@@ -58,5 +58,6 @@ your IDE.
 In Visual Studio you can build everything by clicking `Build -> Build Solution` or `Ctrl + Shift + B`
 
 ## Part 5: Extracting data.
+With the project built you will need to extract the data we need from the client. You will need a copy of the Wrath of the Lich King client for this.
 
 ## Part 6: Setting up Client.
