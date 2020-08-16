@@ -9,7 +9,7 @@ This guide tries to go through everything for inexperienced users parts are skip
 
 [CMake 3.12+](https://cmake.org/download/)
 
-[OpenSSL 1.1+](https://www.openssl.org/source/)
+[OpenSSL 1.1+](https://slproweb.com/products/Win32OpenSSL.html)
 
 [Vulkan SDK](https://vulkan.lunarg.com/)
 
