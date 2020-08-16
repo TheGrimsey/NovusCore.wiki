@@ -1,6 +1,7 @@
 ## Preface
-NovusCore is not production ready at the time of writing and much can & will change before it is. There are no guarantees that current data will work in future versions of the software.
+NovusCore is not production ready at the time of writing and much can & will change before it is. There are no guarantees that current data will work in future versions of the software. We only supports **64-bit** systems.
 
+This guide tries to go through everything for inexperienced users parts are skippable by experienced users.
 ***
 
 ## Part 1: Installation prerequisites.
@@ -10,6 +11,7 @@ NovusCore is not production ready at the time of writing and much can & will cha
 
 [OpenSSL 1.1+](https://www.openssl.org/source/)
 
+[Vulkan SDK](https://vulkan.lunarg.com/)
 
 ### MySQL
 [MySQL Server](https://dev.mysql.com/downloads/mysql/)
@@ -30,4 +32,25 @@ To clone the repo and all submodules from the command-line use the following com
 
 `git clone --recurse-submodules https://github.com/novuscore/NovusCore.git`
 
+![Clone command in powershell](https://i.imgur.com/EyDFOZW.png)
+
 **You can NOT use the download zip option on Github as it won't grab all submodules**
+
+***
+
+## Part 3: Setting up CMake.
+Using CMake you can set up your workspace. 
+1. Open up CMake.
+2. For source select the folder to which you cloned NovusCore (this is the root folder that includes the git files)
+3. Click **Configure** & select your IDE (It should default to one you have installed)
+4. Click **Generate**, if you have installed all required libraries there should be no errors and all paths should have been found automatically.
+5. Click **Open Project** to open NovusCore in your IDE of choice.
+![CMake Output](https://i.imgur.com/zzNrzDJ.png)
+
+***
+
+## Part 4: Building project.
+
+## Part 5: Extracting data.
+
+## Part 6: Setting up Client.
