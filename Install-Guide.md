@@ -30,14 +30,17 @@ This guide tries to go through everything for inexperienced users parts are skip
 ## Part 2: Cloning NovusCore repository.
 NovusCore is divided into multiple submodules you will need to pull all of these to build the engine. You can either use a git GUI program like [Github Desktop](https://desktop.github.com/) or pull it manually via the command-line (You will need git installed for this)
 
+**You can NOT use the download zip option on Github as it won't grab all submodules**
+
 To clone the repo and all submodules from the command-line use the following command:
 
 `git clone --recurse-submodules https://github.com/novuscore/NovusCore.git`
 
-![Clone command in powershell](https://i.imgur.com/EyDFOZW.png)
+To clone the repo and all submodules using Github Desktop:
 
-**You can NOT use the download zip option on Github as it won't grab all submodules**
+![](https://i.imgur.com/AV7PwCA.png)
 
+![](https://i.imgur.com/6w1RCIY.png)
 ***
 
 ## Part 3: Setting up CMake.
@@ -58,6 +61,14 @@ your IDE.
 In Visual Studio you can build everything by clicking `Build -> Build Solution` or `Ctrl + Shift + B`
 
 ## Part 5: Extracting data.
-With the project built you will need to extract the data we need from the client. You will need a copy of the Wrath of the Lich King client for this.
+With the project built you will need to extract the data we need from the client. You will need a copy of the *Wrath of the Lich King client*.
+
+The location of the extractor should be either `[CMake Build Folder]\Debug\` or `[CMake Build Folder]\Release\` depending on your build configuration. Grab `dataextractor` from there and copy it to your Wrath of the Lich King client folder. The extractor should be in the same folder as the Wow executable.
+
+Now run the Data Extractor.
+
+![](https://i.imgur.com/7oLLs9C.png)
+
+The extractor will put all the data it extracts into a folder called `ExtractedData`
 
 ## Part 6: Setting up Client.
