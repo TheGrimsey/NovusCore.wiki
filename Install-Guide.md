@@ -1,9 +1,9 @@
 ## Preface
-NovusCore is not production ready at the time of writing and much can & will change before it is. There are no guarantees that current data will work in future versions of the software. We only supports **64-bit** systems.
+NovusCore is not production-ready at the time of writing and much can & will change before it is. There are no guarantees that current data will work in future versions of the software. We only support **64-bit** systems.
 
 The main repository is the "stable" build of NovusCore and all the 
 
-This guide tries to go through everything for inexperienced users parts are skippable by experienced users.
+This guide tries to go through everything for inexperienced users. Some parts may be skippable by experienced users.
 ***
 
 ## Part 1: Installation prerequisites.
@@ -20,7 +20,7 @@ This guide tries to go through everything for inexperienced users parts are skip
 
 [MySQL Connector/C](https://dev.mysql.com/downloads/c-api/)
 
-*Note: As of MySQL 8.0 the C api is integrated into MySQL directly and you only require MySQL Server*
+*Note: As of MySQL 8.0 the C API is integrated into MySQL directly and you only require MySQL Server*
 
 
 **To build from source you will need a way to compile the code.** I recommend [Visual Studio Community Edition](https://visualstudio.microsoft.com/) on Windows but any IDE supported by CMake will work.
