@@ -63,7 +63,7 @@ In Visual Studio you can build everything by clicking `Build -> Build Solution` 
 ## Part 5: Extracting data.
 With the project built you will need to extract the data we need from the client. You will need a copy of the *Wrath of the Lich King client*.
 
-The location of the extractor should be either `[CMake Build Folder]\Debug\` or `[CMake Build Folder]\Release\` depending on your build configuration. Grab `dataextractor` from there and copy it to your Wrath of the Lich King client folder. The extractor should be in the same folder as the Wow executable.
+The location of the extractor executable will be either `[CMake Build Folder]\Debug\` or `[CMake Build Folder]\Release\` depending on your build configuration. Grab `dataextractor` from there and copy it to your Wrath of the Lich King client folder. The extractor should be in the same folder as the Wow executable.
 
 Now run the Data Extractor.
 
